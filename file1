@@ -2,4 +2,10 @@ Today i study jenkins class
 basic understanding of the concepts the File
 #create and switch to a new Branch
 git checkout -b branch name
+#to add in git 
+git add filename
+git add file1
+#To commit the changes
+git commit -m "Message"
+git commit -m "file1 added"
 
