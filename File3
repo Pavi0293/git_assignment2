@@ -1,0 +1,4 @@
+Cherry-picking a commit in Git involves selecting a specific commit from one branch
+Applying its changes as a new commit onto another branch. 
+This process allows for the selective 
+transfer of individual changes without merging the entire source branch.
