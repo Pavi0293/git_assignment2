@@ -1,4 +1,5 @@
 Task 2 : create a commit and use git revertuse it
 git commit -m "message"
 git commit -m "Files are added in git repo"
-
+git view / status of the file
+git status
